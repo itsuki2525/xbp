@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <!-- ⑥↓タイトルを変えてみよう -->
+    <title>APIキーを利用したプログラミング</title>
+    <!-- ⑤スタイルシートの設定をしよう -->
+     <link rel="stylesheet" href="css/style.css">
+    <!-- h1.htmlからある行をコピペしてくればOK -->
+</head>
+<body><body style="background-color: #f8f4db;"></body>
+<div class="container">
+  <!-- 左側のテキスト部分 -->
+  <div class="text-container">
+    <h1>ランダム旅行先ルート作成</h1>
+    <p style="font-size: 30px; font-weight: 300;">
+    予算（10,000円、5,000円、3,000円、1,000円）から選んで、ランダムに旅行先を決定し、横浜を出発地とした往復ルートを表示します。<br>
+    </p>
+    <h2>参考にしたサイト</h2>
+    <p style="font-size: 20px; font-weight: 300;">
+    ・Google Cloud Platform　URL: <a href="https://console.cloud.google.com">console.cloud.google.com</a><br>
+    ・Route API（Googleのルート検索API）<br>
+    </p>
+    <h2>どんな機能を使ったか</h2>
+    <p style="font-size: 20px; font-weight: 300;">
+    ・「予算別の条件で旅行先を絞り込み」：予算の選択に合わせて、予算内に収まった候補駅を抽出<br>
+    ・「ランダムなルートの作成」：絞り込んだ候補から重複なしで目的地を選び、「横浜駅 → 選んだ駅 → … → 横浜駅」のルートを自動で作成<br>
+    ・「Google Route APIを使用」：Google Route APIを用い、緯度・経度（latLng）と TRANSIT 指定を使って経路を検索し、移動時間や路線情報を取得<br>
+    ・「目安データでの補完」：APIから経路や運賃が返らない区間があっても途中で止まらず、あらかじめ設定した片道目安時間・路線名・往復目安運賃で補って最後まで表示<br>
+    ・「合計時間・交通費・差額の表示」：ルート全体の合計移動時間、交通費の合計目安、選んだ予算との差額をまとめて出力
+    </p>
+    <h2>実行してみた</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, 600px); gap: 20px;">
+  <img src="./ペースト済み 2026-11-29 8.11.05 午後.png" width="600" alt="10000">
+  <img src=".//ペースト済み 2026-11-29 8.11.13 午後.png" width="600" alt="5000">
+  <img src="./ペースト済み 2026-11-29 8.11.19 午後.png" width="600" alt="3000">
+  <img src="./ペースト済み 2026-11-29 8.11.25 午後.png" width="600" alt="1000">
+</div>
+
+
+<h2>ソースコード</h2>
