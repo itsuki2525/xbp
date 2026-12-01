@@ -24,10 +24,10 @@ logotohome img{
 html, body {
 	font-size: 16px;
 	font-family: sans-serif;
-	color: #393939;
+	color: #e7edf8;
     margin-left: 15px;
     margin-bottom: 40px;
-	background: #efefef;
+	background-color: #081326;
 }
 h1{
     text-indent: 0em;
@@ -48,26 +48,88 @@ p{
 }
 span.blackback{
     text-indent: 3em;
-    background: #393939;
-    color: #efefef;
+    background: #dce8fa;
+    color: #101b32;
 }
 
 a {
   transition: opacity 0.3s ease;
 }
+
+a:link,
+a:visited {
+  color: #d5c2ff;
+}
+
 a:hover {
-  opacity: 0.7; /* マウスを乗せると少し透ける */
+  color: #fff1b8;
+  opacity: 1;
 }
 
 html, body {
-  background-color: #fdfbf7;
-  background-image: repeating-linear-gradient(
-    45deg,
-    #f3efe6,
-    #f3efe6 10px,
-    #fdfbf7 10px,
-    #fdfbf7 20px
-  );
+  background-color: #081326;
+  background-image:
+    radial-gradient(circle at 82% 14%, rgba(255, 246, 205, 0.95) 0 42px, rgba(255, 246, 205, 0.16) 43px, transparent 115px),
+    radial-gradient(circle at 12% 18%, rgba(230, 239, 255, 0.8) 1px, transparent 2px),
+    radial-gradient(circle at 32% 9%, rgba(230, 239, 255, 0.7) 1px, transparent 2px),
+    radial-gradient(circle at 61% 27%, rgba(230, 239, 255, 0.65) 1px, transparent 2px),
+    radial-gradient(circle at 91% 42%, rgba(230, 239, 255, 0.7) 1px, transparent 2px),
+    radial-gradient(circle at 19% 62%, rgba(230, 239, 255, 0.55) 1px, transparent 2px),
+    linear-gradient(160deg, #101d38 0%, #081326 58%, #111d35 100%);
+  background-attachment: fixed;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  bottom: 0;
+  width: clamp(120px, 20vw, 260px);
+  height: min(64vh, 560px);
+  pointer-events: none;
+  opacity: 0.82;
+  transform-origin: bottom center;
+  animation: susuki-sway 6s ease-in-out infinite alternate;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 520'%3E%3Cg fill='none' stroke='%23c9b982' stroke-linecap='round' stroke-width='2.4'%3E%3Cpath d='M18,520 Q32,310 58,151 M66,520 Q74,300 96,111 M119,520 Q124,350 137,184 M168,520 Q160,315 174,133 M219,520 Q208,340 193,177'/%3E%3Cpath d='M58,151 Q41,120 29,91 M96,111 Q102,82 117,57 M137,184 Q123,157 119,128 M174,133 Q188,101 197,72 M193,177 Q211,150 218,120' stroke='%23ead69c' stroke-width='1.5'/%3E%3Cpath d='M51,137 l-16,-3 M46,128 l12,-11 M40,116 l-15,-8 M36,105 l9,-12 M91,96 l-13,-8 M99,82 l14,-10 M106,68 l-9,-8 M132,170 l-13,-5 M128,158 l10,-8 M125,146 l-11,-9 M179,119 l-12,-8 M184,108 l14,-6 M190,94 l-8,-10 M199,163 l-11,-3 M205,151 l12,-7 M211,137 l-7,-11' stroke='%23ead69c' stroke-width='1.2'/%3E%3Cpath d='M25,436 Q44,416 60,399 M72,452 Q92,432 108,416 M165,447 Q147,426 136,408 M212,426 Q193,409 180,393' stroke='%23c9b982' stroke-width='2'/%3E%3C/g%3E%3Cg fill='%23f1dfa9'%3E%3Cellipse cx='28' cy='89' rx='2.2' ry='5' transform='rotate(-28 28 89)'/%3E%3Cellipse cx='35' cy='134' rx='2' ry='5' transform='rotate(-75 35 134)'/%3E%3Cellipse cx='57' cy='117' rx='2' ry='5' transform='rotate(42 57 117)'/%3E%3Cellipse cx='24' cy='108' rx='2' ry='5' transform='rotate(-60 24 108)'/%3E%3Cellipse cx='46' cy='104' rx='2' ry='5' transform='rotate(35 46 104)'/%3E%3Cellipse cx='117' cy='56' rx='2.2' ry='5' transform='rotate(25 117 56)'/%3E%3Cellipse cx='80' cy='88' rx='2' ry='5' transform='rotate(-55 80 88)'/%3E%3Cellipse cx='113' cy='72' rx='2' ry='5' transform='rotate(55 113 72)'/%3E%3Cellipse cx='107' cy='60' rx='2' ry='5' transform='rotate(-45 107 60)'/%3E%3Cellipse cx='119' cy='128' rx='2.2' ry='5' transform='rotate(-18 119 128)'/%3E%3Cellipse cx='113' cy='161' rx='2' ry='5' transform='rotate(-55 113 161)'/%3E%3Cellipse cx='138' cy='151' rx='2' ry='5' transform='rotate(45 138 151)'/%3E%3Cellipse cx='197' cy='71' rx='2.2' ry='5' transform='rotate(20 197 71)'/%3E%3Cellipse cx='168' cy='111' rx='2' ry='5' transform='rotate(-55 168 111)'/%3E%3Cellipse cx='198' cy='102' rx='2' ry='5' transform='rotate(45 198 102)'/%3E%3Cellipse cx='218' cy='119' rx='2.2' ry='5' transform='rotate(28 218 119)'/%3E%3Cellipse cx='188' cy='160' rx='2' ry='5' transform='rotate(-55 188 160)'/%3E%3Cellipse cx='217' cy='148' rx='2' ry='5' transform='rotate(42 217 148)'/%3E%3C/g%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+}
+
+body::before {
+  left: 0;
+}
+
+body::after {
+  right: 0;
+  --susuki-flip: -1;
+  animation-delay: -3s;
+}
+
+body > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes susuki-sway {
+  from {
+    transform: scaleX(var(--susuki-flip, 1)) rotate(-2deg);
+  }
+  to {
+    transform: scaleX(var(--susuki-flip, 1)) rotate(2deg);
+  }
+}
+
+@media (max-width: 600px) {
+  body::before,
+  body::after {
+    opacity: 0.58;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after {
+    animation: none;
+  }
 }
 
 /* セクション全体を中央揃えにする */
@@ -83,14 +145,21 @@ html, body {
   font-size: 28px;
   letter-spacing: 2px;
   margin-bottom: 30px;
-  border-bottom: 1px solid #ccc; /* 下にうっすら線を引く場合 */
+  border-bottom: 1px solid rgba(220, 232, 250, 0.45);
   display: inline-block;
   padding-bottom: 8px;
+  color: #eaf0fb;
+  text-shadow: 0 0 18px rgba(193, 214, 255, 0.35);
 }
 
 /* 各カードのスタイル */
 .card {
   margin-bottom: 50px; /* カード同士の間隔 */
+  padding: 22px 16px;
+  border: 1px solid rgba(190, 211, 245, 0.18);
+  border-radius: 12px;
+  background: rgba(15, 29, 54, 0.64);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.22);
 }
 
 /* 画像のサイズと枠の設定 */
@@ -104,18 +173,26 @@ html, body {
 
 /* 青色のリンク見出し */
 .card h3 a {
-  color: #1a0dab;      /* 画像のような青色 */
+  color: #c9dcff;
   font-size: 20px;
   text-decoration: underline; /* 下線をつける */
 }
 
 .card h3 a:hover {
-  color: #0000cc;      /* ホバー時に少し濃い青にする */
+  color: #fff3c4;
+}
+
+.card li a {
+  color: #c9dcff;
+}
+
+.card li a:hover {
+  color: #fff3c4;
 }
 
 /* 説明テキスト */
 .card p {
-  color: #555555;      /* 少し落ち着いたグレー */
+  color: #c0cbe0;
   font-size: 14px;
   line-height: 1.8;    /* 行間を広げて読みやすく */
   margin-top: 10px;
@@ -124,24 +201,26 @@ html, body {
 .main-header {
   text-align: center;      /* 文字を中央揃えにする */
   padding: 50px 20px;      /* 上下にたっぷりと余白をとる */
-  background-color: #f7f7f7; /* 薄い背景色を敷く（不要ならこの行を消す） */
+  background-color: rgba(12, 24, 46, 0.62);
   margin-bottom: 40px;     /*CONTENTSとの間に隙間を作る */
-  border-bottom: 1px solid #e0e0e0; /* 下部にうっすら線を引く */
+  border-bottom: 1px solid rgba(213, 226, 248, 0.24);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
 }
 
 /* メインの大きな文字 */
 .main-header h1 {
   font-size: 36px;         /* 文字を大きくする */
   font-weight: bold;
-  color: #222222;          /* 引き締まった黒色 */
+  color: #f4f6fb;
   margin-bottom: 8px;      /* タイトルとサブタイトルの間隔 */
   letter-spacing: 2px;     /* 文字の間隔を少し広げておしゃれに */
+  text-shadow: 0 0 22px rgba(191, 212, 255, 0.38);
 }
 
 /* サブタイトル（ポートフォリオ一覧など） */
 .main-header p {
   font-size: 14px;
-  color: #666666;          /* 少し薄めのグレー */
+  color: #bac7df;
   letter-spacing: 1px;
 }
 
