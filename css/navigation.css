@@ -1,0 +1,37 @@
+.home-link {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid rgba(190, 211, 245, 0.55);
+  border-radius: 999px;
+  background: rgba(15, 29, 54, 0.94);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  color: #eaf0fb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-link:link,
+.home-link:visited {
+  color: #eaf0fb;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+  border-color: #fff1b8;
+  background: #24395b;
+  color: #fff1b8;
+  outline: 2px solid #fff1b8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .home-link {
+    right: 12px;
+    bottom: 12px;
+  }
+}
